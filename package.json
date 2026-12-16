@@ -1,0 +1,12 @@
+{
+  "name": "la-corrala-escondida",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "qr": "qrcode -t svg -o qr-carta.svg \"https://chechuja.github.io/LaCorralaEscondidaAlcalaDeHenares/carta.html\"",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
