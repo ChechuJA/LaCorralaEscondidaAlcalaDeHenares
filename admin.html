@@ -9,6 +9,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="admin.css">
+  <script src="menu-images.js" defer></script>
   <script src="admin.js" defer></script>
 </head>
 <body class="admin-page">
@@ -52,6 +53,11 @@
             <label for="item-description">Descripción</label><textarea id="item-description" rows="3" maxlength="1500"></textarea>
             <label for="item-price">Precio</label><input id="item-price" maxlength="100" placeholder="Ejemplo: 9,50€ o Consultar">
             <label class="checkbox-label" for="item-available"><input id="item-available" type="checkbox"> Disponible</label>
+            <label for="item-image">Fotografía del producto</label>
+            <img id="item-image-preview" class="item-image-preview" alt="" hidden>
+            <input id="item-image" type="file" accept="image/jpeg,image/png,image/webp">
+            <div class="menu-editor-actions"><button type="button" id="remove-item-image">Quitar fotografía</button></div>
+            <p class="help">Las nuevas fotografías se comprimen. Los cambios se publican junto al resto de la carta.</p>
           </fieldset>
         </section>
         <section class="admin-card">

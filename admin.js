@@ -17,6 +17,8 @@ const itemName = document.getElementById("item-name");
 const itemDescription = document.getElementById("item-description");
 const itemPrice = document.getElementById("item-price");
 const itemAvailable = document.getElementById("item-available");
+const itemImage = document.getElementById("item-image");
+const itemImagePreview = document.getElementById("item-image-preview");
 let token = "";
 let sha = "";
 let content = null;
@@ -99,7 +101,23 @@ function renderItemFields() {
   itemDescription.value = item?.description || "";
   itemPrice.value = item?.price || "";
   itemAvailable.checked = item?.available !== false;
+  itemImage.value = "";
+  itemImagePreview.hidden = true;
+  itemImagePreview.removeAttribute("src");
+  if (item?.image) {
+    if (isMenuImageSource(item.image)) {
+      itemImagePreview.src = item.image;
+      itemImagePreview.hidden = false;
+    } else {
+      message("La imagen de este producto tiene un formato no válido. Puedes sustituirla o quitarla.");
+    }
+  }
 }
+
+itemImagePreview.addEventListener("error", () => {
+  itemImagePreview.hidden = true;
+  message("No se pudo cargar la imagen de este producto. Puedes sustituirla o quitarla.");
+});
 
 function renderItems(selectedIndex = 0) {
   const group = selectedGroup();
@@ -236,6 +254,36 @@ async function compressPhoto(file) {
     bitmap.close();
   }
 }
+
+itemImage.addEventListener("change", async () => {
+  const file = itemImage.files[0];
+  const item = selectedItem();
+  if (!file || !item || busy) return;
+  busy = true;
+  fields.disabled = true;
+  connectButton.disabled = true;
+  try {
+    message("Preparando la fotografía del producto…");
+    item.image = await compressPhoto(file);
+    renderItemFields();
+    message("Fotografía preparada. Publica los cambios para guardarla.");
+  } catch (error) {
+    message(`No se pudo añadir la fotografía: ${error.message}`);
+  } finally {
+    itemImage.value = "";
+    fields.disabled = false;
+    connectButton.disabled = false;
+    busy = false;
+  }
+});
+
+document.getElementById("remove-item-image").addEventListener("click", () => {
+  const item = selectedItem();
+  if (!item) return;
+  delete item.image;
+  renderItemFields();
+  message("Fotografía retirada. Publica los cambios para guardar.");
+});
 
 photoInput.addEventListener("change", async () => {
   const file = photoInput.files[0];

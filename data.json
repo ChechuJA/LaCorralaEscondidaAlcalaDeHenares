@@ -16,25 +16,29 @@
           "name": "Navidad en La Corrala",
           "description": "20 diciembre viene Papá Noel 24 diciembre tarde buena con dj y sorpresas 31 diciembre tarde vieja con dj y sorpresas - Después de las uvas a las 2:00 copazos desde 10€ y musicón (no cobramos entrada)",
           "price": "Consultar",
-          "available": true
+          "available": true,
+          "image": "imagenes/navidad-en-la-corrala-3c35d7dd47.jpg"
         },
         {
           "name": "Menú navidad 1",
           "description": "Para esas comidas/cenas especiales que ya se acercan. 35€ por persona. Para más información preguntar al personal.",
           "price": "Consultar (la fuente indica 25€ y 35€)",
-          "available": true
+          "available": true,
+          "image": "imagenes/menu-navidad-1-cd221f5cf3.jpg"
         },
         {
           "name": "Menú navidad 2",
           "description": "Para esas comidas/cenas especiales que ya se van acercando. 45€ por persona. Para más información preguntar al personal.",
           "price": "45,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/menu-navidad-2-e871560746.jpg"
         },
         {
           "name": "Menú del amor",
           "description": "Menú enamorados. Si buscas tener un momento especial con tu persona favorita este es ideal, en una zona privada para vosotros a la luz de las velas y con el aroma de las rosas. ¡Pregúntanos!",
           "price": "85,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/menu-del-amor-4ad4d4a55d.jpg"
         }
       ]
     },
@@ -57,85 +61,99 @@
           "name": "Zumos",
           "description": "",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/zumos-3511731d04.jpg"
         },
         {
           "name": "Cocacola",
           "description": "",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cocacola-ab615f0ae1.jpg"
         },
         {
           "name": "Cocacola zero",
           "description": "",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cocacola-zero-1972561541.png"
         },
         {
           "name": "Fanta naranja",
           "description": "",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/fanta-naranja-9efa3bc3ce.jpg"
         },
         {
           "name": "Fanta limón",
           "description": "",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/fanta-limon-08d1e80212.jpg"
         },
         {
           "name": "Sprite",
           "description": "",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/sprite-082ee21065.jpg"
         },
         {
           "name": "Aquarius",
           "description": "",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/aquarius-5f58f868f7.png"
         },
         {
           "name": "Nestea",
           "description": "",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/nestea-d1a727d432.jpg"
         },
         {
           "name": "Tónica",
           "description": "",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tonica-b60644e5d9.jpg"
         },
         {
           "name": "Tónicas afrutadas",
           "description": "Naranja, limón o wild berry.",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tonicas-afrutadas-2d1b1d4839.jpg"
         },
         {
           "name": "Bitter kas",
           "description": "",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/bitter-kas-b4087053a5.png"
         },
         {
           "name": "Red bull",
           "description": "",
           "price": "3,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/red-bull-859c949c3a.jpg"
         },
         {
           "name": "Ginger ale",
           "description": "",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ginger-ale-88c741f0d6.jpg"
         },
         {
           "name": "tónica hibiscus",
           "description": "",
           "price": "3,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tonica-hibiscus-f545887f61.jpg"
         },
         {
           "name": "Agua con gas pequeña",
@@ -147,31 +165,36 @@
           "name": "agua con gas 0,75",
           "description": "Solan de Cabras.",
           "price": "4,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/agua-con-gas-0-75-afd4b6583c.jpg"
         },
         {
           "name": "Tinto de verano",
           "description": "",
           "price": "4,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tinto-de-verano-69aaf5cbf2.jpg"
         },
         {
           "name": "Tinto de verano granizado",
           "description": "",
           "price": "4,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tinto-de-verano-granizado-082be8b15f.jpg"
         },
         {
           "name": "Limonada granizada",
           "description": "",
           "price": "6,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/limonada-granizada-426e253f0e.jpg"
         },
         {
           "name": "Lipton melocotón",
           "description": "",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/lipton-melocoton-b200474198.jpg"
         }
       ]
     },
@@ -182,61 +205,71 @@
           "name": "Doble",
           "description": "Victoria Málaga.",
           "price": "3,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/doble-aa059ca653.jpg"
         },
         {
           "name": "Jarra",
           "description": "De Victoria Málaga.",
           "price": "4,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/jarra-abf47ce290.jpg"
         },
         {
           "name": "Tercio Victoria Málaga",
           "description": "",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tercio-victoria-malaga-d724ab09f2.jpg"
         },
         {
           "name": "Tostada 0,0 Victoria Málaga",
           "description": "",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tostada-0-0-victoria-malaga-2a29710fca.jpg"
         },
         {
           "name": "Sin gluten",
           "description": "Daura de Estrella Damm.",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/sin-gluten-29fc7606be.jpg"
         },
         {
           "name": "Aguila sin filtrar",
           "description": "",
           "price": "3,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/aguila-sin-filtrar-7746c42971.jpg"
         },
         {
           "name": "Alhambra",
           "description": "Sabor intenso, cuerpo y espuma consistente.",
           "price": "4,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/alhambra-5d70620e0e.jpg"
         },
         {
           "name": "Grimbergen double ambrée",
           "description": "Una cerveza oscura con el sabor agridulce del caramelo y las ciruelas secas, elaborada con lúpulo y malta de doble fermentación.",
           "price": "5,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/grimbergen-double-ambree-297966f56f.jpg"
         },
         {
           "name": "Paulaner",
           "description": "Notas de plátano y clavo con ligeros toques cítricos.",
           "price": "5,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/paulaner-ffe24bfac7.jpg"
         },
         {
           "name": "Botellín Victoria Málaga 20cl",
           "description": "",
           "price": "2,20€",
-          "available": false
+          "available": false,
+          "image": "imagenes/botellin-victoria-malaga-20cl-439b3731af.jpg"
         }
       ]
     },
@@ -247,7 +280,8 @@
           "name": "botella vino extra menú",
           "description": "",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/botella-vino-extra-menu-ff18044b06.jpg"
         }
       ]
     },
@@ -269,127 +303,148 @@
           "name": "Torreznos con patatas y pimientos",
           "description": "Torreznos con patatas y pimientos del padrón.",
           "price": "13,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/torreznos-con-patatas-y-pimientos-e2d5ed9b73.jpg"
         },
         {
           "name": "Torrezno",
           "description": "1 unidad.",
           "price": "4,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/torrezno-af55ba3dd8.jpg"
         },
         {
           "name": "Parrillada de verduras",
           "description": "Berenjena, calabacín, pimiento rojo, pimiento verde, zanahoria, cebolla roja, tomate y lascas de queso parmesano.",
           "price": "13,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/parrillada-de-verduras-d4b2e2a591.jpg"
         },
         {
           "name": "Huevos rotos con jamón",
           "description": "",
           "price": "12,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/huevos-rotos-con-jamon-0af8a3ab79.jpg"
         },
         {
           "name": "Nachos increibles",
           "description": "Nachos con guacamole, queso cheddar, pico de gallo, y frijoles. *no se pueden quitar ingredientes*",
           "price": "12,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/nachos-increibles-0abda6f535.jpg"
         },
         {
           "name": "Oreja",
           "description": "Oreja en adobo a la plancha con toque picante y queso parmesano.",
           "price": "11,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/oreja-477ab23c89.jpg"
         },
         {
           "name": "Patatas dip-ferentes",
           "description": "Patatas con queso Cheddar fundido, salsa ranchera y bacón.",
           "price": "11,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/patatas-dip-ferentes-f6da7962a8.jpg"
         },
         {
           "name": "Croquetas Rabo de toro",
           "description": "Cremosas croquetas gourmet. (6 unidades) *las croquetas no se pueden combinar*",
           "price": "11,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/croquetas-rabo-de-toro-b94df137ab.jpg"
         },
         {
           "name": "Croquetas de chuletón",
           "description": "Croquetas gourmet. 6 unidades. (Las croquetas no se pueden combinar)",
           "price": "11,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/croquetas-de-chuleton-ceb52cfa3a.jpg"
         },
         {
           "name": "Croquetas jamón ibérico de bellota",
           "description": "Cremosas croquetas Gourmet. (6 unidades) *Las croquetas no se pueden combinar*",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/croquetas-jamon-iberico-de-bellota-cd131ccb33.jpg"
         },
         {
           "name": "Croquetas de boletus",
           "description": "Cremosas croquetas gourmet. (6 unidades) *Las croquetas no se pueden combinar.*",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/croquetas-de-boletus-b980d544b6.jpg"
         },
         {
           "name": "Croquetas de gambas al ajillo.",
           "description": "Croquetas cremosas gourmet. (6 unidades) *Las croquetas no se pueden combinar.*",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/croquetas-de-gambas-al-ajillo-7726c424ff.jpg"
         },
         {
           "name": "Berenjenas en tempura",
           "description": "Con miel de caña. (8 unidades)",
           "price": "10,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/berenjenas-en-tempura-2d26f23db6.jpg"
         },
         {
           "name": "Salchipapas",
           "description": "patatas con mini salchichas y salsa barbacoa.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/salchipapas-4ba929ad1b.jpg"
         },
         {
           "name": "Alitas de pollo",
           "description": "(5 unidades)",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/alitas-de-pollo-505194c25f.jpg"
         },
         {
           "name": "Papas arrugás",
           "description": "con mojo picón.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/papas-arrugas-e6b97572c4.jpg"
         },
         {
           "name": "Tequeños caseros",
           "description": "Queso latino envuelto en una masa de harina de trigo y llevados a la freidora. (6 unidades) Acompañados de salsa Guasacaca y mermelada de tomate.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tequenos-caseros-e14bcd795f.jpg"
         },
         {
           "name": "Fingers de pollo",
           "description": "Fingers de pollo con salsa barbacoa y salsa miel y mostaza.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/fingers-de-pollo-5032d72bf0.jpg"
         },
         {
           "name": "Tosta de solomillo y rulo",
           "description": "Tosta de rulo de cabra con solomillo, cebolla caramelizada casera y miel de caña.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tosta-de-solomillo-y-rulo-94c8433b6d.jpg"
         },
         {
           "name": "Patatas con salsas",
           "description": "A elección del chef.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/patatas-con-salsas-b5169b501d.jpg"
         },
         {
           "name": "Pincho moruno",
           "description": "Con patatas bravas.",
           "price": "4,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/pincho-moruno-646c5c33fd.jpg"
         },
         {
           "name": "Plato embutidos",
@@ -406,19 +461,22 @@
           "name": "La Corrala",
           "description": "Carne, cebolla caramelizada, bacón, mix de lechuga, tomate, queso chédar, salsa miel y mostaza. Acompañada de patatas fritas caseras. (No se puede quitar ningún ingrediente)",
           "price": "15,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/la-corrala-586b1558bb.jpg"
         },
         {
           "name": "Hamburguesa especial",
           "description": "Ternera, queso de rulo de cabra, mermelada de tomate, y canónigos. (NO SE PUEDE QUITAR NINGÚN INGREDIENTE) Acompañada con patatas fritas caseras.",
           "price": "15,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/hamburguesa-especial-25db8fca2a.jpg"
         },
         {
           "name": "Pollo Corrala",
           "description": "Pechuga de pollo a la plancha, queso cheddar, lechuga, cebolla caramelizada, y salsa barbacoa. Acompañada de patatas fritas caseras. (No se puede quitar ningún ingrediente)",
           "price": "14,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/pollo-corrala-da19c8dbbf.jpg"
         }
       ]
     },
@@ -429,37 +487,43 @@
           "name": "Fritura de pescado",
           "description": "Calamares, cazón, rejos, chopitos, gamba arrocera y boquerones.",
           "price": "26,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/fritura-de-pescado-4198808ce1.jpg"
         },
         {
           "name": "Calamares",
           "description": "Calamares a la andaluza con ensalada.",
           "price": "12,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/calamares-1b047e0d1b.jpg"
         },
         {
           "name": "Cazón en adobo",
           "description": "Cazón en adobo con ensalada.",
           "price": "10,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cazon-en-adobo-0112f887bc.jpg"
         },
         {
           "name": "Rejos",
           "description": "",
           "price": "10,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/rejos-b9f3c84d5a.jpg"
         },
         {
           "name": "Chopitos",
           "description": "",
           "price": "10,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/chopitos-c468e88bba.jpg"
         },
         {
           "name": "Boquerones",
           "description": "",
           "price": "10,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/boquerones-585bd25df5.jpg"
         }
       ]
     },
@@ -470,13 +534,15 @@
           "name": "Ensalada Corrala",
           "description": "Mezclum de lechugas, tomates, zanahoria rallada, remolacha rallada, frutos secos y jamón serrano.",
           "price": "12,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ensalada-corrala-37af87497d.jpg"
         },
         {
           "name": "Ensalada de queso Brie",
           "description": "Mezclum de lechugas con queso Brie empanado, naranja y reducción de frutos rojos.",
           "price": "10,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ensalada-de-queso-brie-7e2e846791.jpg"
         }
       ]
     },
@@ -487,19 +553,22 @@
           "name": "Pajita comestible extra",
           "description": "Pajitas comestibles de sabores, no contienen gluten.",
           "price": "1,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/pajita-comestible-extra-f960db5f23.jpg"
         },
         {
           "name": "Franmule",
           "description": "Jameson, sirope de mango, sirope jengibre, lima, azúcar blanca, y ginger beer.",
           "price": "11,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/franmule-702e47c156.jpg"
         },
         {
           "name": "Moscow Mule",
           "description": "Sirope de jengibre, lima, triple seco y montura de jengibre. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "11,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/moscow-mule-1b776c5b34.png"
         },
         {
           "name": "Sangría con Sancho Panza",
@@ -517,67 +586,78 @@
           "name": "La Paloma",
           "description": "Tequila, lima, azúcar, pomelo.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/la-paloma-eb7b9f5935.jpg"
         },
         {
           "name": "La Corrala Escondida",
           "description": "Cachaça, amaretto, puré de coco y puré de fresa. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/la-corrala-escondida-bde0201c5e.png"
         },
         {
           "name": "Long Island Ice Tea",
           "description": "Ron blanco, vodka, ginebra, tequila, triple seco, mix de limones, lima y Coca-Cola.. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/long-island-ice-tea-14fc824b9d.png"
         },
         {
           "name": "Bahama mama",
           "description": "Ron, Malibú, licor de plátano, zumo de piña, zumo de naranja y granadina. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/bahama-mama-6e049c16ed.png"
         },
         {
           "name": "Margarita",
           "description": "Tequila, triple seco, zumo de lima, zumo de naranja y azúcar",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/margarita-64b2c6b5f3.png"
         },
         {
           "name": "Tequila Sunrise",
           "description": "Tequila, zumo de naranja y granadina. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "8,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tequila-sunrise-21201d6f71.png"
         },
         {
           "name": "Caipiriña",
           "description": "Cachaça, azúcar y lima. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/caipirina-71dc99f887.png"
         },
         {
           "name": "Blue Hawaian",
           "description": "Ron blanco, Malibú, blue curaçao y zumo de piña. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/blue-hawaian-c53c36652f.png"
         },
         {
           "name": "Daikiri",
           "description": "Ron blanco, zumo de lima y azúcar. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/daikiri-acbc07081f.png"
         },
         {
           "name": "Aperol Spritz",
           "description": "Aperol, cava. y gaseosa. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/aperol-spritz-3a75e353ac.png"
         },
         {
           "name": "Piña colada",
           "description": "Piña natural, coco, puré de coco, zumo de piña, ron y Malibú. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "8,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/pina-colada-0d9ec5536d.png"
         }
       ]
     },
@@ -588,31 +668,36 @@
           "name": "Mojito clásico",
           "description": "Hierbabuena, azúcar moreno, lima, ron y Sprite. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/mojito-clasico-8181dae42f.png"
         },
         {
           "name": "Mojito de sabores",
           "description": "A escoger un solo sabor. Hierbabuena, lima, ron, sabor elegido, gaseosa. (Fresa, sandía, mango, fruta de la pasión o coco)",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/mojito-de-sabores-7c41384f71.png"
         },
         {
           "name": "Mojito sweet melón",
           "description": "Hierbabuena, lima, Puerto de Indias melón, gaseosa. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/mojito-sweet-melon-5f4fe214e8.jpg"
         },
         {
           "name": "Mojito Cereza Italiana",
           "description": "La ESTRELLA de La Corrala. El más pedido de todos los mojitos, no te resistas a él. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/mojito-cereza-italiana-8bf9dc3cff.png"
         },
         {
           "name": "Mojito Pandora",
           "description": "¡Novedad! Mojito de açai. Lima, hierbabuena, ron, açai y gaseosa. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/mojito-pandora-6ed24e2ece.jpg"
         }
       ]
     },
@@ -623,13 +708,15 @@
           "name": "San Francisco",
           "description": "Zumo de naranja, zumo de piña, zumo de melocotón y granadina. Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/san-francisco-5577087c50.png"
         },
         {
           "name": "Porn Star Martini",
           "description": "(No incluye el chupito..) Nuestros cócteles son elaborados a mano, con lo cuál se pueden demorar un poco en llegar a tu mesa.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/porn-star-martini-bca92a7a4e.png"
         }
       ]
     },
@@ -640,31 +727,36 @@
           "name": "Rioja Hallazgo joven",
           "description": "Aroma intenso con notas robles, vainilla y especias.",
           "price": "Copa 3,50€ · Botella 21,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/rioja-hallazgo-joven-27ab1b20b0.png"
         },
         {
           "name": "Ribera crianza Irreverente",
           "description": "Potente, frutoso y con toques maduros.",
           "price": "Copa 3,50€ · Botella 21,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ribera-crianza-irreverente-b8de76a351.jpg"
         },
         {
           "name": "Verdejo Señorío De Lizia",
           "description": "Fresco, buena acidez, aromas a fruta blanca y notas herbáceas con final ligeramente amargo.",
           "price": "Copa 3,50€ · Botella 21,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/verdejo-senorio-de-lizia-08e8be1a65.png"
         },
         {
           "name": "Ramón Bilbao",
           "description": "Rioja crianza 2022",
           "price": "Copa 3,50€ · Botella 25,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ramon-bilbao-0441ef0e2d.jpg"
         },
         {
           "name": "Gente Corriente",
           "description": "Blanco semidulce.",
           "price": "Copa 3,50€ · Botella 21,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/gente-corriente-6962de0e6e.jpg"
         }
       ]
     },
@@ -675,7 +767,8 @@
           "name": "Coulant de chocolate",
           "description": "Coulant relleno de chocolate fundido, con una bola de helado de vainilla, bañado en azúcar glas.",
           "price": "5,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/coulant-de-chocolate-234f167d20.jpg"
         }
       ]
     },
@@ -686,61 +779,71 @@
           "name": "Menta poleo",
           "description": "",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/menta-poleo-4fb4a036a5.png"
         },
         {
           "name": "Manzanilla.",
           "description": "",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/manzanilla-0f451e23d6.png"
         },
         {
           "name": "Rooibos mango-fresa",
           "description": "Rooibos, trozos de mango, trozos de fresa, limonaria, pétalos de caléndula y aroma natural.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/rooibos-mango-fresa-0e65adbcfa.png"
         },
         {
           "name": "Te negro Delirios del Quijote.",
           "description": "Té negro, canela, avellana, pasas, almendras, naranja, cardamomo y aroma de galleta especiada con almendra, canela y naranja.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/te-negro-delirios-del-quijote-ed666aaecd.png"
         },
         {
           "name": "Té negro del buen humor",
           "description": "Té negro, naranja, mango, papaya, fresa, frambuesa, grosella, azahar, girasol, limoncillo y aroma natural de lima tropical y naranja.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/te-negro-del-buen-humor-b78d051595.png"
         },
         {
           "name": "Té negro Earl Grey con flores.",
           "description": "",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/te-negro-earl-grey-con-flores-37fd9e2595.png"
         },
         {
           "name": "Té blanco bosque de moras.",
           "description": "Moras, papaya, trozos de manzana, pétalos de caléndula, flor de jazmín y aroma de dulce mora.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/te-blanco-bosque-de-moras-a552e9277f.png"
         },
         {
           "name": "Té rojo canela y limón.",
           "description": "Té pu-erh, trozos de limón, canela y aroma.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/te-rojo-canela-y-limon-0a47cf12ce.png"
         },
         {
           "name": "Té verde Tuareg.",
           "description": "Gunpowder, hierbabuena y aroma natural. Digestivo y tonificante.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/te-verde-tuareg-b8e44cd54d.png"
         },
         {
           "name": "Negro americano",
           "description": "Té negro Earl Grey con leche.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/negro-americano-928c35276c.jpg"
         }
       ]
     },
@@ -751,97 +854,113 @@
           "name": "Café con leche",
           "description": "",
           "price": "2,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-con-leche-0873e19d2d.png"
         },
         {
           "name": "Largo de café",
           "description": "Más café que leche.",
           "price": "2,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/largo-de-cafe-dc8205a9a9.jpg"
         },
         {
           "name": "Café manchado",
           "description": "Más leche que café.",
           "price": "2,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-manchado-6199480b85.jpg"
         },
         {
           "name": "Café cortado",
           "description": "",
           "price": "2,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-cortado-9a8899c3f9.png"
         },
         {
           "name": "Café solo",
           "description": "",
           "price": "2,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-solo-2f06817862.png"
         },
         {
           "name": "Café americano",
           "description": "Café solo con agua hirviendo.",
           "price": "2,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-americano-3c000f5921.jpg"
         },
         {
           "name": "Capuccino",
           "description": "Café con crema de leche y canela en polvo.",
           "price": "2,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/capuccino-ab55e1b682.png"
         },
         {
           "name": "Vaso con leche",
           "description": "",
           "price": "1,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/vaso-con-leche-65a0042201.jpg"
         },
         {
           "name": "Colacao",
           "description": "",
           "price": "2,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/colacao-9d3a787609.png"
         },
         {
           "name": "Café Bombón",
           "description": "Con leche condensada.",
           "price": "2,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-bombon-a93d8c559b.png"
         },
         {
           "name": "Vienés",
           "description": "Café con nata montada y chocolate en polvo.",
           "price": "3,60€",
-          "available": true
+          "available": true,
+          "image": "imagenes/vienes-087fa9f1b4.png"
         },
         {
           "name": "Blanco y negro",
           "description": "Café con una bola de helado de vainilla.",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/blanco-y-negro-cc80894397.png"
         },
         {
           "name": "Frappé sin alcohol",
           "description": "Café con leche, hielo pilé y nata montada con un toque de chocolate en polvo, terminado con un barquillo.",
           "price": "5,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/frappe-sin-alcohol-8e95fe6fa1.png"
         },
         {
           "name": "Frappé Baileys",
           "description": "Café con Baileys, hielo pilé, nata montada, con toque de cacao en polvo y terminado con un barquillo.",
           "price": "6,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/frappe-baileys-7b554af39a.jpg"
         },
         {
           "name": "Café Habanna",
           "description": "Café con ron Habana 7, con nata montada, con toques de canela en polvo y azúcar moreno por encima, terminado con un barquillo.",
           "price": "6,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-habanna-686dfac77c.png"
         },
         {
           "name": "Café Irlandés",
           "description": "Café sobre whisky Jameson, con nata montada, con un toque de canela en polvo y terminado con un barquillo. De los que más piden.. ¿Porque será?",
           "price": "6,30€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cafe-irlandes-645cbdffea.png"
         }
       ]
     },
@@ -852,55 +971,64 @@
           "name": "Puerto de Indias",
           "description": "Elige tu favorito.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/puerto-de-indias-bc42f177b8.jpg"
         },
         {
           "name": "Larios 12",
           "description": "Aroma fresco de limón, naranja, enebro, mandarina y pomelo.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/larios-12-04fb2c0fd8.jpg"
         },
         {
           "name": "Larios",
           "description": "carácter mediterráneo, frescura y suavidad, elaborada con enebro y cítricos (naranja y limón) de forma doblemente destilada para obtener un sabor equilibrado y versátil.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/larios-ad30d53e9d.jpg"
         },
         {
           "name": "Seagrams",
           "description": "Sabor seco, fresco, con notas balsámicas y herbáceas, predominando el enebro.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/seagrams-000943d48c.jpg"
         },
         {
           "name": "Beefeater",
           "description": "Fuerte perfil de enebro, notas cítricas intensas y toques especiados y herbales, dejando un final limpio y persistente.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/beefeater-0db846dc80.jpg"
         },
         {
           "name": "Tanqueray",
           "description": "Sabor seco y herbal.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/tanqueray-bf40b1cba0.jpg"
         },
         {
           "name": "Bombay Saphire",
           "description": "Predominio del enebro, pero equilibrado con notas cítricas (limón) y especiadas, con un final seco y fresco.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/bombay-saphire-9828302a73.jpg"
         },
         {
           "name": "Vodka Eristoff",
           "description": "Sabor suave y equilibrado, con un matiz ligeramente afrutado.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/vodka-eristoff-aa9af2d160.jpg"
         },
         {
           "name": "Absolut Vodka",
           "description": "Es un vodka con cuerpo, rico y complejo, pero a la vez suave y maduro, con notas distintivas a cereales y un sutil toque de frutos secos.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/absolut-vodka-b68cd32975.jpg"
         }
       ]
     },
@@ -911,67 +1039,78 @@
           "name": "DYC",
           "description": "DYC se caracteriza por su sabor afrutado y robusto.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/dyc-d8c05d52de.jpg"
         },
         {
           "name": "DYC 8 años",
           "description": "En boca es cremoso, malteado y ligeramente picante, con notas de cereal, fruto seco, fruta y un toque final a madera avainillada.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/dyc-8-anos-05beef877f.jpg"
         },
         {
           "name": "Ballantines",
           "description": "El paladar es equilibrado y sutil, con tonos de chocolate con leche, manzana roja y vainilla, resultando en una textura cremosa y ligera.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ballantines-8fc0d2707a.jpg"
         },
         {
           "name": "J&B",
           "description": "Sabor en boca, es suave y dulce, con sabores afrutados, miel, caramelo y un ligero matiz especiado y de frutos secos.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/j-b-37ebc1878d.jpg"
         },
         {
           "name": "Red Label",
           "description": "Se caracteriza por una explosión de sabor con especias aromáticas como la canela y la pimienta, seguidas de notas de manzana fresca y un distintivo final ahumado.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/red-label-0e58cb5539.jpg"
         },
         {
           "name": "White Label",
           "description": "es suave, de cuerpo medio y balanceado, con sabores afrutados (manzana, pera), vainilla, toffee y un ligero matiz especiado y ahumado.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/white-label-c19b02cf69.jpg"
         },
         {
           "name": "100 Pipers",
           "description": "En boca es suave, de cuerpo medio y armónico. Se aprecian sabores a miel, frutas secas (manzana, pera), vainilla y un toque ligeramente especiado.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/100-pipers-c53dbb64ab.jpg"
         },
         {
           "name": "Jameson",
           "description": "En boca, es perfectamente equilibrado, con sabores especiados, de frutos secos, vainilla y notas dulces y suaves de jerez.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/jameson-322f596a52.jpg"
         },
         {
           "name": "Four Roses",
           "description": "Suave, fresco y equilibrado, con sabores afrutados, caramelo y un toque de canela.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/four-roses-3d3616b968.jpg"
         },
         {
           "name": "Cutty Sark",
           "description": "En boca es suave y accesible, con matices de caramelo, miel y frutas frescas.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cutty-sark-b7160b9443.jpg"
         },
         {
           "name": "Jim Beam Bourbon",
           "description": "Sabor suave y equilibrado, con notas de vainilla, caramelo y especias.",
           "price": "Solo 4,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/jim-beam-bourbon-fe5c3cfb7c.jpg"
         }
       ]
     },
@@ -982,67 +1121,78 @@
           "name": "Habana club 7 años",
           "description": "El aroma es complejo e intenso, con notas de tabaco aromático, frutas tropicales maduras, melaza, especias (canela, nuez moscada) y vainilla.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/habana-club-7-anos-e8586da9f4.jpg"
         },
         {
           "name": "Habana club 3 años",
           "description": "En boca, es equilibrado, complejo y suave, con sabores dulces y afrutados que recuerdan a pera caramelizada, plátano, vainilla y ligeras notas cítricas y especiadas.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/habana-club-3-anos-8d1b41bd52.jpg"
         },
         {
           "name": "Brugal",
           "description": "De color ámbar puro, es conocido por ser suave y elegante, con notas de madera y un final ligeramente dulce.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/brugal-9298bfa268.jpg"
         },
         {
           "name": "Barceló",
           "description": "Es un ron suave y equilibrado, con notas de caramelo y vainilla.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/barcelo-cc6090d50b.jpg"
         },
         {
           "name": "Matusalem",
           "description": "Es suave y cremoso, con un final prolongado y notas equilibradas de nueces.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/matusalem-9eab656148.jpg"
         },
         {
           "name": "Legendario",
           "description": "En boca es muy suave, dulce y fragante. Predominan los sabores a miel, sirope, caramelo y frutas secas, con un final ligeramente amaderado y fresco.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/legendario-5ddd27f21f.jpg"
         },
         {
           "name": "Cacique",
           "description": "complejidad cautivadora con notas dulces y melosas de frutos maduros, que se entrelazan con toques suaves de vainilla, caramelo y madera.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cacique-7afd722954.jpg"
         },
         {
           "name": "Santa Teresa",
           "description": "Es afrutado y maduro, con notas que evocan el dulce de la caña de azúcar, caramelo, vainilla y especias. Algunos catadores también encuentran matices de cuero o albaricoque seco.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/santa-teresa-c7eb4e3e61.jpg"
         },
         {
           "name": "Flor de caña",
           "description": "Aromas a caramelo, vainilla, coco tostado y especias dulces. En boca es suave, con matices de frutos secos y un acabado ligeramente amaderado y fresco.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/flor-de-cana-8118da7234.jpg"
         },
         {
           "name": "Bacardí",
           "description": "Es un ron suave y aromático, con delicadas notas florales y afrutadas. Se perciben sutiles toques de almendra y vainilla, con un final seco, limpio y fresco.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/bacardi-919c285831.jpg"
         },
         {
           "name": "Negrita",
           "description": "Presenta notas agradables a pasas y un final dulce.",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/negrita-e9784dd461.jpg"
         }
       ]
     },
@@ -1064,85 +1214,99 @@
           "name": "1177 La Conquista",
           "description": "Ginebra realizada en Cuenca, medalla de oro del internacional wine y spirits awards. Aroma a piel de limón.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/1177-la-conquista-a0da06cdd9.png"
         },
         {
           "name": "G´Vine",
           "description": "Con tónica y uva.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/g-vine-7a092add03.png"
         },
         {
           "name": "Mombasa strawberry",
           "description": "Acompañado con fresas.",
           "price": "9,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/mombasa-strawberry-39bc3124d7.png"
         },
         {
           "name": "Ciroc vodka",
           "description": "",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ciroc-vodka-187b1930b3.png"
         },
         {
           "name": "Brookmans",
           "description": "Ginebra con frutos del bosque.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/brookmans-2b807acc46.png"
         },
         {
           "name": "Nordés",
           "description": "Acompañado con uvas.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/nordes-6fe8e616f7.png"
         },
         {
           "name": "Citadelle",
           "description": "citadelle, tónica y rodaja de naranja.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/citadelle-e9868134c3.png"
         },
         {
           "name": "Hendrick´s",
           "description": "Hendrick´s gin, tónica y pepino",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/hendrick-s-1d3931fe52.png"
         },
         {
           "name": "Bulldog",
           "description": "Bulldog, tónica, corteza de lima y regaliz negro.",
           "price": "10,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/bulldog-960b1e36d8.png"
         },
         {
           "name": "Martin Millers",
           "description": "Acompañado con twist de lima y bayas de enebro.",
           "price": "11,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/martin-millers-d2034dc2c1.png"
         },
         {
           "name": "Gin Mare",
           "description": "Gin Mare acompañada con tónica shweppes y twist de naranja",
           "price": "12,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/gin-mare-d2af16a3af.png"
         },
         {
           "name": "La Mula Rusa",
           "description": "Vodka premiun, ginger ale, media lima, zumo de lima natural.",
           "price": "12,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/la-mula-rusa-21ecd8bcda.png"
         },
         {
           "name": "Lodon Nº3.",
           "description": "ginebra premium, enebro y limón.",
           "price": "12,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/lodon-n-3-d265cc38fb.png"
         },
         {
           "name": "The Botanical´s",
           "description": "Enebro, cardamomo y naranja.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/the-botanical-s-19b6057515.png"
         }
       ]
     },
@@ -1153,37 +1317,43 @@
           "name": "Macallan 12 años",
           "description": "Madurado durante 12 años en barricas americanas. Deliciosamente meloso, especias de madera y cítricos, equilibrado con pasas y caramelo",
           "price": "22,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/macallan-12-anos-3074b58a5c.png"
         },
         {
           "name": "Glenfiddich 12",
           "description": "Glenfiddich es una famosa destilería escocesa en Speyside, conocida mundialmente por su whisky de malta única (single malt), siendo uno de los más vendidos GLOBALMENTE.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/glenfiddich-12-03aa33cf09.png"
         },
         {
           "name": "Knockando 12 años",
           "description": "Knockando es un whisky escocés de malta elaborado en la región de Speyside, conocido por su suavidad, equilibrio y pureza.",
           "price": "11,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/knockando-12-anos-0bbbc665e6.jpg"
         },
         {
           "name": "Black Label",
           "description": "Una exquisita combinación de los whiskies más raros y excepcionales de Escocia, esta mezcla inconfundible de sabores intensos y vibrantes está llena de sabor.",
           "price": "9,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/black-label-ab2cd3b3c5.png"
         },
         {
           "name": "Jack Daniels",
           "description": "Sabor suave, proceso de filtrado gota a gota a través de carbón de arce, antes de la maduración en barricas de roble, de carácter único y gran suavidad.",
           "price": "7,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/jack-daniels-1d1f7e7ea0.png"
         },
         {
           "name": "Cacique 500",
           "description": "Elaborado con melaza en barricas de roble. Perfil dulce y equilibrado con notas de caramelo, vainilla, frutos secos, madera y especias suaves.",
           "price": "10,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/cacique-500-090ea82e68.png"
         }
       ]
     },
@@ -1194,79 +1364,92 @@
           "name": "Vermú Yzaguirre blanco",
           "description": "Blanco o tinto.",
           "price": "3,30€",
-          "available": true
+          "available": true,
+          "image": "imagenes/vermu-yzaguirre-blanco-0a7fc81dc8.jpg"
         },
         {
           "name": "Vermú Irreverente",
           "description": "Irreverente reserva.",
           "price": "3,30€",
-          "available": true
+          "available": true,
+          "image": "imagenes/vermu-irreverente-3115cb6b06.png"
         },
         {
           "name": "Khalúa",
           "description": "Licor de café.",
           "price": "3,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/khalua-800423ad88.png"
         },
         {
           "name": "Terry",
           "description": "Brandy.",
           "price": "3,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/terry-2bacc2ed3d.png"
         },
         {
           "name": "Castellana",
           "description": "Anís dulce.",
           "price": "3,80€",
-          "available": true
+          "available": true,
+          "image": "imagenes/castellana-c6c4a07e70.png"
         },
         {
           "name": "Pacharán",
           "description": "Etxeko.",
           "price": "3,90€",
-          "available": true
+          "available": true,
+          "image": "imagenes/pacharan-b7cb86c599.png"
         },
         {
           "name": "Licor de hierbas",
           "description": "",
           "price": "3,90€",
-          "available": true
+          "available": true,
+          "image": "imagenes/licor-de-hierbas-2bf19ef34a.png"
         },
         {
           "name": "Crema de orujo",
           "description": "Crema de orujo Mayordomo, casera y deliciosa, traída desde Cuenca.",
           "price": "4,20€",
-          "available": true
+          "available": true,
+          "image": "imagenes/crema-de-orujo-01b4464a3b.png"
         },
         {
           "name": "Frangelico",
           "description": "Licor de sabor dulce hecho con avellanas, silvestres tostadas, sumergidas en alcohol junto con bayas y especias.",
           "price": "4,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/frangelico-ef88376c51.png"
         },
         {
           "name": "Baileys",
           "description": "",
           "price": "4,90€",
-          "available": true
+          "available": true,
+          "image": "imagenes/baileys-39aa42418b.png"
         },
         {
           "name": "Malibú",
           "description": "",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/malibu-9e500f179d.jpg"
         },
         {
           "name": "Ponche caballero",
           "description": "Elaborado con aguardientes y brandy de Jerez. Sabor dulce y aromático.",
           "price": "4,50€",
-          "available": true
+          "available": true,
+          "image": "imagenes/ponche-caballero-2deb2daa04.jpg"
         },
         {
           "name": "jaggermaister",
           "description": "",
           "price": "8,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/jaggermaister-7f958e5add.jpg"
         }
       ]
     },
@@ -1277,13 +1460,15 @@
           "name": "Chupitos clásicos.",
           "description": "",
           "price": "3,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/chupitos-clasicos-085ace5d15.jpg"
         },
         {
           "name": "Chupitos especiales",
           "description": "",
           "price": "4,00€",
-          "available": true
+          "available": true,
+          "image": "imagenes/chupitos-especiales-0ff1107cfd.jpg"
         }
       ]
     }

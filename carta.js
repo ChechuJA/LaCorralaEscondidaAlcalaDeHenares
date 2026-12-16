@@ -29,6 +29,26 @@ function renderMenu() {
     items.forEach((item) => {
       const article = document.createElement("article");
       article.className = "carta-item";
+      if (item.image) {
+        if (isMenuImageSource(item.image)) {
+          const image = document.createElement("img");
+          image.className = "carta-item-image";
+          image.src = item.image;
+          image.alt = "";
+          image.loading = "lazy";
+          image.width = 100;
+          image.height = 100;
+          image.addEventListener("error", () => {
+            console.error(`No se pudo cargar la imagen de ${item.name}.`);
+            image.remove();
+          });
+          article.append(image);
+        } else {
+          console.error(`La imagen de ${item.name} tiene un formato no válido.`);
+        }
+      }
+      const details = document.createElement("div");
+      details.className = "carta-item-details";
       const heading = document.createElement("div");
       heading.className = "carta-item-heading";
       const name = document.createElement("h4");
@@ -37,12 +57,13 @@ function renderMenu() {
       price.className = "carta-price";
       price.textContent = item.available === false ? "No disponible" : item.price;
       heading.append(name, price);
-      article.append(heading);
+      details.append(heading);
       if (item.description) {
         const description = document.createElement("p");
         description.textContent = item.description;
-        article.append(description);
+        details.append(description);
       }
+      article.append(details);
       grid.append(article);
     });
     section.append(title, grid);

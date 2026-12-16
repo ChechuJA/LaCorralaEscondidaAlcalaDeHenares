@@ -14,10 +14,10 @@ El QR de [qr-carta.svg](qr-carta.svg) dirige directamente a `carta.html`, dentro
 
 1. Abre `admin.html` desde la web publicada o pulsa **Acceso equipo** al pie.
 2. Conecta con un token personal de GitHub que tenga acceso de lectura y escritura a **Contents** en este repositorio. El repositorio debe existir y contener `data.json` en `main`.
-3. Modifica los textos y el horario. En **Carta digital**, selecciona una categoría y un producto para editar su nombre, descripción, precio y disponibilidad. También puedes añadir o eliminar categorías y productos. Añade hasta tres fotos propias y escribe una descripción para cada una.
+3. Modifica los textos y el horario. En **Carta digital**, selecciona una categoría y un producto para editar su nombre, descripción, precio, disponibilidad y fotografía. También puedes añadir o eliminar categorías y productos. En la galería del local puedes añadir hasta tres fotos propias y escribir una descripción para cada una.
 4. Pulsa **Publicar cambios**. Espera al despliegue de GitHub Pages y comprueba la página pública. Si otra persona ha editado a la vez, vuelve a conectar y revisa los datos antes de repetir los cambios.
 
-La carta de esta web y la de Qamarero son independientes: los cambios realizados en una no se sincronizan con la otra. Las fotos y la carta se guardan en `data.json`; si superan el límite indicado por el editor, utiliza menos fotos o imágenes más pequeñas.
+La carta de esta web y la de Qamarero son independientes: los cambios realizados en una no se sincronizan con la otra. Las fotografías originales de los productos están en `imagenes/`. Las fotografías nuevas subidas desde el editor se comprimen y se guardan junto a la carta y la galería en `data.json`; si superan el límite indicado por el editor, utiliza menos fotos o imágenes más pequeñas.
 
 ### Crear una credencial de acceso
 
@@ -32,7 +32,7 @@ La carta de esta web y la de Qamarero son independientes: los cambios realizados
 
 La dirección y el teléfono proceden de fichas públicas; conviene confirmarlos con el establecimiento. Los horarios encontrados no son consistentes, por lo que la web invita a consultarlos. La galería comienza vacía deliberadamente: sube fotografías propias o autorizadas.
 
-La carta se importó de Qamarero el 16 de diciembre de 2026. Conviene revisar precios, disponibilidad, eventos estacionales y alérgenos antes de utilizarla: por ejemplo, la fuente muestra 25 € para el «Menú navidad 1», pero su descripción indica 35 €, por lo que figura como precio pendiente de confirmación. Los vinos se muestran con sus precios de copa y botella consultados en sus opciones. La web no ofrece información de alérgenos; consulta siempre al personal.
+La carta y 185 fotografías de productos se importaron de Qamarero el 16 de diciembre de 2026 con autorización del propietario; ocho productos no tenían fotografía en la fuente. Conviene revisar precios, disponibilidad, eventos estacionales y alérgenos antes de utilizarla: por ejemplo, la fuente muestra 25 € para el «Menú navidad 1», pero su descripción indica 35 €, por lo que figura como precio pendiente de confirmación. Los vinos se muestran con sus precios de copa y botella consultados en sus opciones. La web no ofrece información de alérgenos; consulta siempre al personal.
 
 Para inspirar el tono se consultaron [Tripadvisor](https://www.tripadvisor.com.ar/Attraction_Review-g562644-d8747894-Reviews-La_Corrala_Escondida_coctel_cafe-Alcala_De_Henares.html) y [una recopilación de opiniones](https://bebidassingulares.es/madrid/alcala-de-henares/la-corrala-escondida-coctel-cafe/). Se mencionan positivamente el entorno, el ambiente y los cócteles; también aparecen críticas sobre cócteles, atención y ventilación. No se han reproducido reseñas ni incorporado imágenes de terceros.
 
