@@ -3,39 +3,19 @@
 const assert = require("node:assert/strict");
 const { readFile } = require("node:fs/promises");
 const test = require("node:test");
-const vm = require("node:vm");
 const QRCode = require("qrcode");
 
-async function runRedirect(menuUrl) {
-  const source = await readFile("carta.js", "utf8");
-  const elements = { "redirect-link": { href: "" }, "redirect-status": { textContent: "" } };
-  let destination;
-  const errors = [];
-  vm.runInNewContext(source, {
-    URL,
-    fetch: async () => ({ ok: true, json: async () => ({ menuUrl }) }),
-    document: { getElementById: (id) => elements[id] },
-    window: { location: { replace: (value) => { destination = value; } } },
-    console: { error: (...args) => errors.push(args) },
-  });
-  await new Promise(setImmediate);
-  return { destination, elements, errors };
-}
-
-test("la carta abre el enlace HTTPS configurado", async () => {
-  const result = await runRedirect("https://example.com/carta");
-  assert.equal(result.destination, "https://example.com/carta");
-  assert.equal(result.elements["redirect-link"].href, result.destination);
+test("la carta importada incluye sus categorías y formatos de vino", async () => {
+  const data = JSON.parse(await readFile("data.json", "utf8"));
+  const items = data.menu.flatMap((group) => group.items);
+  assert.ok(items.length >= 180);
+  assert.ok(items.some((item) => item.name === "Mojito clásico" && item.price === "9,00€"));
+  assert.ok(items.some((item) => item.name === "Ramón Bilbao" && item.price === "Copa 3,50€ · Botella 25,00€"));
+  assert.ok(items.some((item) => item.name === "Botellín Victoria Málaga 20cl" && item.available === false));
+  assert.match(items.find((item) => item.name === "Menú navidad 1").price, /Consultar/);
 });
 
-test("la carta rechaza enlaces inseguros y muestra un error", async () => {
-  const result = await runRedirect("javascript:alert(1)");
-  assert.equal(result.destination, undefined);
-  assert.match(result.elements["redirect-status"].textContent, /No hemos podido abrir/);
-  assert.equal(result.errors.length, 1);
-});
-
-test("el QR imprimible apunta a la ruta estable de la carta", async () => {
+test("el QR imprimible apunta a la carta de esta web", async () => {
   const url = "https://chechuja.github.io/LaCorralaEscondidaAlcalaDeHenares/carta.html";
   const file = await readFile("qr-carta.svg", "utf8");
   assert.equal(file.slice(file.indexOf("<svg ")), await QRCode.toString(url, { type: "svg" }));

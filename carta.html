@@ -3,18 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Abriendo la carta · La Corrala Escondida</title>
+  <meta name="theme-color" content="#172d28">
+  <meta name="description" content="Carta digital de La Corrala Escondida: cócteles, bebidas y picoteo en Alcalá de Henares.">
+  <title>La carta · La Corrala Escondida</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="carta.css">
   <script src="carta.js" defer></script>
 </head>
 <body>
-  <main class="wrap section">
-    <p class="eyebrow dark">LA CORRALA ESCONDIDA</p>
-    <h1>Tu carta está a un paso.</h1>
-    <p id="redirect-status">Abriendo la carta…</p>
-    <p><a id="redirect-link" class="inline-link" href="https://r.qamarero.com/la-corrala-escondida-coctel-cafe">ABRIR LA CARTA ↗</a></p>
-    <p><a href="index.html">Volver a la web</a></p>
+  <header class="header">
+    <a class="brand" href="index.html"><span class="brand-mark">✳</span><span>LA CORRALA <small>ESCONDIDA</small></span></a>
+    <a class="menu-home" href="index.html">← Volver a la web</a>
+  </header>
+  <main>
+    <section class="carta-heading"><div class="wrap"><p class="eyebrow">CÓCTEL · CAFÉ · ALCALÁ DE HENARES</p><h1>Nuestra <em>carta.</em></h1><p>Elige tu próximo favorito y disfruta sin prisa.</p></div></section>
+    <section class="wrap carta-content" aria-labelledby="carta-title">
+      <div class="carta-intro"><div><p class="eyebrow dark">HECHA PARA COMPARTIR</p><h2 id="carta-title">Un brindis por <em>cada momento.</em></h2></div><p>Consulta al equipo sobre alérgenos, disponibilidad y precios antes de pedir.</p></div>
+      <div class="carta-filters"><label for="menu-search">Buscar en la carta<input id="menu-search" type="search" placeholder="Por ejemplo, mojito o café"></label><label for="menu-category">Categoría<select id="menu-category"><option value="">Todas las categorías</option></select></label></div>
+      <p id="menu-status" class="carta-status" role="status" aria-live="polite">Cargando la carta…</p>
+      <div id="menu-sections"></div>
+      <noscript><p>Para consultar la carta, activa JavaScript o pregunta a nuestro equipo.</p></noscript>
+    </section>
   </main>
+  <footer><div class="wrap footer-inner"><a class="footer-brand" href="index.html">✳ &nbsp; LA CORRALA ESCONDIDA</a><span>UN RINCÓN EN ALCALÁ DE HENARES</span><a href="admin.html">Acceso equipo</a></div></footer>
 </body>
 </html>

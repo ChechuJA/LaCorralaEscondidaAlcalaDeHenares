@@ -1,7 +1,7 @@
 "use strict";
 
 const API = "https://api.github.com/repos/ChechuJA/LaCorralaEscondidaAlcalaDeHenares/contents/data.json";
-const fieldNames = ["eyebrow", "intro", "headline", "story", "address", "phone", "hours", "menuUrl"];
+const fieldNames = ["eyebrow", "intro", "headline", "story", "address", "phone", "hours"];
 const status = document.getElementById("status");
 const tokenInput = document.getElementById("token");
 const connectButton = document.getElementById("connect");
@@ -10,6 +10,13 @@ const editor = document.getElementById("editor");
 const photoList = document.getElementById("photo-list");
 const photoInput = document.getElementById("photo-file");
 const publishButton = document.getElementById("publish");
+const groupSelect = document.getElementById("menu-group");
+const itemSelect = document.getElementById("menu-item");
+const itemFields = document.getElementById("item-fields");
+const itemName = document.getElementById("item-name");
+const itemDescription = document.getElementById("item-description");
+const itemPrice = document.getElementById("item-price");
+const itemAvailable = document.getElementById("item-available");
 let token = "";
 let sha = "";
 let content = null;
@@ -76,6 +83,109 @@ function renderPhotos() {
   });
 }
 
+function selectedGroup() {
+  return groupSelect.value === "" ? null : content.menu[Number(groupSelect.value)];
+}
+
+function selectedItem() {
+  const group = selectedGroup();
+  return !group || itemSelect.value === "" ? null : group.items[Number(itemSelect.value)];
+}
+
+function renderItemFields() {
+  const item = selectedItem();
+  itemFields.disabled = !item;
+  itemName.value = item?.name || "";
+  itemDescription.value = item?.description || "";
+  itemPrice.value = item?.price || "";
+  itemAvailable.checked = item?.available !== false;
+}
+
+function renderItems(selectedIndex = 0) {
+  const group = selectedGroup();
+  itemSelect.replaceChildren();
+  if (!group || !group.items.length) {
+    const option = document.createElement("option");
+    option.value = "";
+    option.textContent = "No hay productos";
+    itemSelect.append(option);
+  } else {
+    group.items.forEach((item, index) => {
+      const option = document.createElement("option");
+      option.value = String(index);
+      option.textContent = item.name || "(Sin nombre)";
+      itemSelect.append(option);
+    });
+    itemSelect.value = String(Math.min(selectedIndex, group.items.length - 1));
+  }
+  renderItemFields();
+}
+
+function renderGroups(selectedIndex = 0) {
+  groupSelect.replaceChildren();
+  if (!content.menu.length) {
+    const option = document.createElement("option");
+    option.value = "";
+    option.textContent = "No hay categorías";
+    groupSelect.append(option);
+  } else {
+    content.menu.forEach((group, index) => {
+      const option = document.createElement("option");
+      option.value = String(index);
+      option.textContent = group.name;
+      groupSelect.append(option);
+    });
+    groupSelect.value = String(Math.min(selectedIndex, content.menu.length - 1));
+  }
+  renderItems();
+}
+
+groupSelect.addEventListener("change", () => renderItems());
+itemSelect.addEventListener("change", renderItemFields);
+itemName.addEventListener("input", () => {
+  const item = selectedItem();
+  if (!item) return;
+  item.name = itemName.value;
+  itemSelect.selectedOptions[0].textContent = item.name || "(Sin nombre)";
+});
+itemDescription.addEventListener("input", () => { const item = selectedItem(); if (item) item.description = itemDescription.value; });
+itemPrice.addEventListener("input", () => { const item = selectedItem(); if (item) item.price = itemPrice.value; });
+itemAvailable.addEventListener("change", () => { const item = selectedItem(); if (item) item.available = itemAvailable.checked; });
+
+document.getElementById("add-group").addEventListener("click", () => {
+  const input = document.getElementById("new-group");
+  const name = input.value.trim();
+  if (!name) { message("Escribe el nombre de la categoría."); return; }
+  if (content.menu.some((group) => group.name.toLocaleLowerCase("es") === name.toLocaleLowerCase("es"))) { message("Ya existe una categoría con ese nombre."); return; }
+  content.menu.push({ name, items: [] });
+  input.value = "";
+  renderGroups(content.menu.length - 1);
+});
+document.getElementById("remove-group").addEventListener("click", () => {
+  const group = selectedGroup();
+  if (!group) { message("Selecciona una categoría."); return; }
+  if (!window.confirm(`¿Eliminar la categoría «${group.name}» y todos sus productos?`)) return;
+  const index = Number(groupSelect.value);
+  content.menu.splice(index, 1);
+  renderGroups(index);
+});
+document.getElementById("add-item").addEventListener("click", () => {
+  const group = selectedGroup();
+  if (!group) { message("Añade o selecciona una categoría primero."); return; }
+  group.items.push({ name: "Nuevo producto", description: "", price: "Consultar", available: true });
+  renderItems(group.items.length - 1);
+  itemName.focus();
+  itemName.select();
+});
+document.getElementById("remove-item").addEventListener("click", () => {
+  const item = selectedItem();
+  if (!item) { message("Selecciona un producto."); return; }
+  if (!window.confirm(`¿Eliminar «${item.name}» de la carta?`)) return;
+  const index = Number(itemSelect.value);
+  selectedGroup().items.splice(index, 1);
+  renderItems(index);
+});
+
 connectButton.addEventListener("click", async () => {
   if (busy) return;
   const candidate = tokenInput.value.trim();
@@ -90,10 +200,12 @@ connectButton.addEventListener("click", async () => {
     const file = await githubRequest(`${API}?ref=main`);
     const data = JSON.parse(decodeBase64(file.content));
     if (!Array.isArray(data.photos)) throw new Error("El formato de la galería no es válido.");
+    if (!Array.isArray(data.menu) || data.menu.some((group) => typeof group.name !== "string" || !Array.isArray(group.items) || group.items.some((item) => typeof item.name !== "string" || typeof item.description !== "string" || typeof item.price !== "string"))) throw new Error("El formato de la carta no es válido.");
     content = data;
     sha = file.sha;
     fieldNames.forEach((name) => { document.getElementById(name).value = data[name] || ""; });
     renderPhotos();
+    renderGroups();
     fields.disabled = false;
     message("Conectado. Ya puedes editar el contenido.");
   } catch (error) {
@@ -153,17 +265,9 @@ photoInput.addEventListener("change", async () => {
 editor.addEventListener("submit", async (event) => {
   event.preventDefault();
   if (busy || !token || !content) return;
-  let menuUrl;
-  try {
-    menuUrl = new URL(document.getElementById("menuUrl").value);
-    if (menuUrl.protocol !== "https:") throw new Error("La dirección de la carta debe comenzar por https://.");
-  } catch (error) {
-    message(error.message.startsWith("La dirección") ? error.message : "Introduce una dirección válida para la carta.");
-    return;
-  }
   if (content.photos.some((photo) => !photo.alt.trim())) { message("Añade una descripción a cada foto antes de publicar."); return; }
+  if (content.menu.some((group) => !group.name.trim() || group.items.some((item) => !item.name.trim() || !item.price.trim()))) { message("Revisa la carta: todas las categorías y productos necesitan nombre, y cada producto necesita un precio o «Consultar»."); return; }
   fieldNames.forEach((name) => { content[name] = document.getElementById(name).value.trim(); });
-  content.menuUrl = menuUrl.href;
   const json = `${JSON.stringify(content, null, 2)}\n`;
   if (new TextEncoder().encode(json).length > 700000) { message("Las fotos ocupan demasiado espacio. Prueba con menos imágenes o con fotografías más pequeñas."); return; }
   busy = true;

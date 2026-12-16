@@ -8,11 +8,6 @@ async function loadContent() {
     const value = data[element.dataset.field];
     if (typeof value === "string") element.textContent = value;
   });
-  const menu = document.getElementById("menu-link");
-  if (typeof data.menuUrl === "string") {
-    const url = new URL(data.menuUrl);
-    if (url.protocol === "https:") menu.href = url.href;
-  }
   const phone = document.getElementById("phone-link");
   if (typeof data.phone === "string") phone.href = `tel:${data.phone.replace(/[^\d+]/g, "")}`;
   if (Array.isArray(data.photos) && data.photos.length) {
