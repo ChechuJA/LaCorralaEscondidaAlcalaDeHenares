@@ -1,0 +1,9 @@
+# Instrucciones del proyecto
+
+- Responde en español claro: el equipo que administra la web puede no saber programar ni usar Copilot. La guía para personas está en [README.md](../README.md); mantenla actualizada cuando cambie el procedimiento de edición o publicación.
+- Es una web estática sin backend ni compilación obligatoria. `index.html` y `site.js` muestran la portada; `carta.html` y `carta.js`, la carta; `admin.html` y `admin.js`, el editor.
+- `data.json` contiene los textos, `photos` y `menu`. Cada categoría tiene `name` e `items`; cada producto tiene `name`, `description` y `price` como textos, `available` y, opcionalmente, `image`. Conserva la estructura, el contenido existente y los acentos; no inventes precios, horarios ni disponibilidad. La carta de Qamarero no se sincroniza.
+- El panel lee y publica `data.json` en `main` mediante la API de GitHub; la URL del repositorio está en `admin.js`. Las imágenes originales están en `imagenes/` y las imágenes nuevas del panel se guardan comprimidas en `data.json`. Respeta las validaciones y los formatos de imágenes existentes.
+- El panel es público y el token de GitHub concede permisos sobre el repositorio, no solo sobre la carta. No guardes ni solicites tokens en archivos, código, documentación o registros; no afirmes que el panel dispone de autenticación propia. No despliegues ni modifiques permisos sin autorización.
+- El QR de `qr-carta.svg` apunta a una URL fija definida en `package.json` y comprobada en `test/carta.test.js`. Si cambia la dirección pública, actualiza ambos, regenera el QR y avisa de que hay que sustituir los impresos o mantener una redirección.
+- Para comprobar cambios ejecuta `npm test` cuando corresponda. Para una vista local usa `python -m http.server 8000`; el editor necesita el repositorio y una credencial válidos para publicar.

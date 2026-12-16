@@ -1,32 +1,54 @@
 # La Corrala Escondida
 
-Web estática para La Corrala Escondida Cóctel-Café, en Alcalá de Henares. No necesita servidor propio. La carta está incluida en la propia web y se puede actualizar desde el panel.
+Web estática para La Corrala Escondida Cóctel-Café, en Alcalá de Henares. No necesita servidor propio. La carta está incluida en la propia web y se puede actualizar desde el panel, sin instalar nada ni tener GitHub Copilot.
 
-## Publicar en GitHub Pages
+## Guía rápida para el equipo
+
+### Cambiar un precio o producto
+
+1. Entra en la web publicada y pulsa **Acceso equipo** al final de la página. También puedes abrir `admin.html` en esa misma dirección.
+2. Introduce tu token personal de GitHub y pulsa **Conectar**. La primera vez, sigue las instrucciones de [crear una credencial](#crear-una-credencial-de-acceso); necesitas una cuenta con permiso de escritura en el repositorio.
+3. En **Carta digital**, elige una **Categoría** y un **Producto**. Cambia el **Precio**, por ejemplo `9,50€` o `Consultar`. También puedes cambiar el nombre, la descripción y la fotografía.
+4. Si el producto se ha agotado, desmarca **Disponible**: seguirá apareciendo, pero mostrará «No disponible» en lugar del precio. Usa **Añadir producto** o **Eliminar producto** si corresponde; eliminar una categoría también elimina sus productos.
+5. Pulsa **Publicar cambios** al final y espera el mensaje «Cambios guardados». Espera después a que termine el despliegue y comprueba la carta pública. Si no ves el cambio, recarga la página y comprueba el estado del despliegue.
+
+Los cambios solo se publican al pulsar el botón; cerrar la pestaña antes los descarta. Si aparece un aviso de que otra persona ha modificado el contenido, volver a conectar carga su versión y descarta tus cambios sin publicar: anótalos antes y repítelos tras revisar la información.
+
+### Cambiar el resto de la web
+
+- En **Edita la información** puedes modificar los textos de presentación, la dirección, el teléfono y el horario.
+- En **Galería** puedes añadir hasta tres fotografías propias o autorizadas y escribir una descripción para cada una. Las fotografías de productos y galería admiten JPG, PNG o WebP de menos de 15 MB cada una; el editor las comprime. Si indica que las fotos ocupan demasiado espacio, utiliza menos imágenes o más pequeñas.
+- Los botones de añadir, eliminar o cambiar fotos también requieren pulsar **Publicar cambios**. Revisa la web tras publicar.
+- La carta de esta web y la de Qamarero son independientes: los cambios realizados en una no se sincronizan con la otra. Confirma los precios y la disponibilidad en ambas.
+
+Si no puedes acceder al panel, pide ayuda a la persona responsable del repositorio. Como alternativa técnica, una persona con permiso de escritura puede editar [data.json](data.json) en GitHub: abrir el archivo, pulsar el lápiz, modificar solo los campos necesarios respetando el formato JSON y guardar con **Commit changes**. Un cambio incorrecto de comillas o comas puede impedir que cargue la carta; revisa la web tras publicar.
+
+### Crear una credencial de acceso
+
+- El responsable del repositorio debe dar permiso de escritura a cada administrador en su propia cuenta de GitHub. No hace falta GitHub Copilot.
+- En GitHub ve a **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**. Elige el propietario del repositorio, selecciona solo este repositorio, establece una fecha de caducidad y concede **Repository permissions → Contents → Read and write**.
+- Copia el token y pégalo únicamente en el panel de la web oficial. Se mantiene en memoria durante esa sesión y se envía directamente a la API de GitHub; no se guarda en el navegador ni en los archivos. Cierra la pestaña al terminar y revócalo en GitHub si se pierde o queda expuesto. Al caducar, crea otro.
+- GitHub puede limitar los tokens de grano fino de colaboradores externos. Si tu cuenta no puede crear uno con escritura para este repositorio, utiliza la edición de archivos en GitHub o consulta la [documentación de GitHub](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens); no compartas el token del propietario.
+
+**Importante:** el panel es público; la seguridad de publicación depende de los permisos de GitHub. Un token con acceso a Contents puede modificar más archivos del repositorio, no solo el contenido de la web. No lo compartas ni lo introduzcas en una copia de la web que no sea de confianza. Mantén en el repositorio solo contenido apto para publicación.
+
+## Dominio y alojamiento recomendado
+
+Para una web informativa como esta, una opción económica es **Cloudflare Pages**, conectado al repositorio de GitHub: su plan gratuito permite dominio propio y hasta 500 despliegues al mes. El dominio se compra y renueva aparte; compara el precio de renovación, no solo la oferta del primer año. Consulta los [límites actuales](https://developers.cloudflare.com/pages/platform/limits/) antes de contratar. No hace falta contratar un servidor ni una base de datos para esta versión.
+
+Para ponerlo en marcha, la persona técnica puede [importar el repositorio en Cloudflare Pages](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/), elegir `main` como rama de producción, `exit 0` como comando de compilación y la raíz del proyecto (`.`) como directorio de salida. Cada publicación del panel actualiza `data.json` en GitHub; Cloudflare debe estar conectado a esa rama para desplegarla automáticamente. Después, [añade el dominio en Pages y configura el DNS](https://developers.cloudflare.com/pages/configuration/custom-domains/); para usar el dominio raíz, Cloudflare requiere gestionar sus servidores DNS. Verifica HTTPS, la carta y el panel en el dominio definitivo. El panel seguirá mencionando GitHub Pages en sus mensajes, aunque el despliegue lo haga Cloudflare.
+
+Este panel es útil para las pruebas, pero requiere cuentas y credenciales de GitHub y da permisos amplios sobre el repositorio. Si el equipo necesita acceso sencillo sin GitHub o permisos limitados solo a la carta, habría que implantar un gestor de contenidos con autenticación y permisos adecuados; contratar un dominio o alojamiento por sí solo no añade esas funciones.
+
+Para pruebas también se puede usar GitHub Pages como se indica abajo. Antes de usarlo para un negocio, revisa sus [límites y condiciones de uso](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits); GitHub restringe ciertos usos comerciales.
+
+## Publicar pruebas en GitHub Pages
 
 1. Sube el contenido de esta carpeta al repositorio `ChechuJA/LaCorralaEscondidaAlcalaDeHenares`, en la rama `main`. No subas `node_modules`.
 2. En GitHub entra en **Settings → Pages → Build and deployment**, elige **Deploy from a branch**, selecciona `main` y `/ (root)` y guarda.
 3. Espera a que termine el despliegue. La dirección prevista es `https://chechuja.github.io/LaCorralaEscondidaAlcalaDeHenares/`. Confirma que funciona antes de imprimir el QR.
 
-El QR de [qr-carta.svg](qr-carta.svg) dirige directamente a `carta.html`, dentro de la propia web. Imprime el SVG sobre fondo blanco, sin recortarlo, y comprueba su lectura con varios móviles. Si la dirección pública de GitHub Pages o el nombre del repositorio cambian, hay que actualizar la dirección del comando `qr` en [package.json](package.json), ejecutar `npm install` y `npm run qr`, y volver a imprimirlo. Los cambios de productos o precios no obligan a cambiar el QR.
-
-## Editar la web
-
-1. Abre `admin.html` desde la web publicada o pulsa **Acceso equipo** al pie.
-2. Conecta con un token personal de GitHub que tenga acceso de lectura y escritura a **Contents** en este repositorio. El repositorio debe existir y contener `data.json` en `main`.
-3. Modifica los textos y el horario. En **Carta digital**, selecciona una categoría y un producto para editar su nombre, descripción, precio, disponibilidad y fotografía. También puedes añadir o eliminar categorías y productos. En la galería del local puedes añadir hasta tres fotos propias y escribir una descripción para cada una.
-4. Pulsa **Publicar cambios**. Espera al despliegue de GitHub Pages y comprueba la página pública. Si otra persona ha editado a la vez, vuelve a conectar y revisa los datos antes de repetir los cambios.
-
-La carta de esta web y la de Qamarero son independientes: los cambios realizados en una no se sincronizan con la otra. Las fotografías originales de los productos están en `imagenes/`. Las fotografías nuevas subidas desde el editor se comprimen y se guardan junto a la carta y la galería en `data.json`; si superan el límite indicado por el editor, utiliza menos fotos o imágenes más pequeñas.
-
-### Crear una credencial de acceso
-
-- Usa una cuenta propia con permiso de escritura en el repositorio. No compartas tu token con otras personas.
-- En GitHub ve a **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**. Elige el propietario del repositorio, selecciona solo este repositorio, establece una fecha de caducidad y concede **Repository permissions → Contents → Read and write**.
-- Copia el token y pégalo únicamente en el editor de la web. Permanece en memoria durante esa sesión y se envía directamente a la API de GitHub; no se guarda en el navegador ni en los archivos. Cierra la pestaña al terminar y revócalo en GitHub si se pierde o queda expuesto.
-- GitHub puede limitar los tokens de grano fino de colaboradores externos. Si tu cuenta no puede crear uno con escritura para este repositorio, utiliza la edición de archivos en GitHub o consulta la [documentación de GitHub](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens); no compartas el token del propietario.
-
-**Importante:** este panel es público; la seguridad de publicación depende de los permisos de GitHub. Un token con acceso a Contents puede modificar más archivos del repositorio, no solo el contenido de la web. El panel no debe usarse desde una copia de la web que no sea de confianza. Mantén en el repositorio solo contenido apto para publicación.
+El QR de [qr-carta.svg](qr-carta.svg) dirige actualmente a la carta de GitHub Pages. Imprime el SVG sobre fondo blanco, sin recortarlo, y comprueba su lectura con varios móviles. Al cambiar al dominio definitivo o cambiar la dirección de la carta, actualiza la URL del comando `qr` en [package.json](package.json) y la URL esperada en la prueba de [test/carta.test.js](test/carta.test.js); instala las dependencias con `npm install` si todavía no están instaladas, ejecuta `npm run qr` y `npm test`, y vuelve a imprimirlo. Mantén operativa la dirección anterior o configura una redirección si ya hay QR impresos. Los cambios de productos o precios no obligan a cambiar el QR.
 
 ## Datos pendientes de confirmar
 
