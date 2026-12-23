@@ -8,8 +8,7 @@ async function loadContent() {
     const value = data[element.dataset.field];
     if (typeof value === "string") element.textContent = value;
   });
-  const phone = document.getElementById("phone-link");
-  if (typeof data.phone === "string") phone.href = `tel:${data.phone.replace(/[^\d+]/g, "")}`;
+  renderPhones(data.phone);
   if (Array.isArray(data.photos) && data.photos.length) {
     const gallery = document.getElementById("gallery-grid");
     const figures = data.photos.filter((photo) => photo && isMenuImageSource(photo.src)).map((photo) => {
@@ -34,6 +33,24 @@ function createElement(tag, className, text) {
   if (className) element.className = className;
   if (text !== undefined) element.textContent = text;
   return element;
+}
+
+function renderPhones(value) {
+  if (typeof value !== "string" || !value.trim()) return;
+  const container = document.getElementById("phone-list");
+  const phones = value.split(/\s*[\/·;]\s*/).map((phone) => phone.trim()).filter((phone) => phone.replace(/\D/g, "").length >= 6);
+  if (!phones.length) {
+    container.textContent = value;
+    return;
+  }
+  const nodes = [];
+  phones.forEach((phone, index) => {
+    if (index) nodes.push(" · ");
+    const link = createElement("a", "", phone);
+    link.href = `tel:${phone.replace(/[^\d+]/g, "")}`;
+    nodes.push(link);
+  });
+  container.replaceChildren(...nodes);
 }
 
 function formatInteger(value) {

@@ -16,7 +16,7 @@ Los cambios solo se publican al pulsar el botón; cerrar la pestaña antes los d
 
 ### Cambiar el resto de la web
 
-- En **Edita la información** puedes modificar los textos de presentación, la dirección, el teléfono y el horario.
+- En **Edita la información** puedes modificar los textos de presentación, la dirección, el teléfono y el horario. Para mostrar varios teléfonos, sepáralos con una barra: `603 39 48 65 / 692 068 134`; cada uno será un enlace para llamar.
 - En **Galería** puedes añadir fotografías propias o autorizadas (hasta 12 en total) y escribir una descripción para cada una. Las fotografías de productos y galería admiten JPG, PNG o WebP de menos de 15 MB cada una; el editor las comprime. Si indica que las fotos ocupan demasiado espacio, utiliza menos imágenes o más pequeñas.
 - Los botones de añadir, eliminar o cambiar fotos también requieren pulsar **Publicar cambios**. Revisa la web tras publicar.
 - La carta de esta web y la de Qamarero son independientes: los cambios realizados en una no se sincronizan con la otra. Confirma los precios y la disponibilidad en ambas.
@@ -61,7 +61,7 @@ El QR de [qr-carta.svg](qr-carta.svg) dirige actualmente a la carta de GitHub Pa
 
 ## Datos pendientes de confirmar
 
-La dirección y el teléfono proceden de fichas públicas; conviene confirmarlos con el establecimiento. Los horarios encontrados no son consistentes, por lo que la web invita a consultarlos. Instagram indica un segundo teléfono de reservas (692 068 134) que no figura en la web: confirma si debe añadirse.
+La dirección y los teléfonos proceden de fichas públicas: 603 39 48 65 y 692 068 134 (este último figura en Instagram como teléfono de reservas). Conviene confirmarlos con el establecimiento. Los horarios encontrados no son consistentes, por lo que la web invita a consultarlos.
 
 La carta y 185 fotografías de productos se importaron de Qamarero el 16 de diciembre de 2026 con autorización del propietario; ocho productos no tenían fotografía en la fuente. Conviene revisar precios, disponibilidad, eventos estacionales y alérgenos antes de utilizarla: por ejemplo, la fuente muestra 25 € para el «Menú navidad 1», pero su descripción indica 35 €, por lo que figura como precio pendiente de confirmación. Los vinos se muestran con sus precios de copa y botella consultados en sus opciones. La web no ofrece información de alérgenos; consulta siempre al personal.
 
