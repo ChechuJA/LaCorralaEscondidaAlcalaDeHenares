@@ -2,6 +2,7 @@
 
 const API = "https://api.github.com/repos/ChechuJA/LaCorralaEscondidaAlcalaDeHenares/contents/data.json";
 const fieldNames = ["eyebrow", "intro", "headline", "story", "address", "phone", "hours"];
+const MAX_PHOTOS = 12;
 const status = document.getElementById("status");
 const tokenInput = document.getElementById("token");
 const connectButton = document.getElementById("connect");
@@ -217,7 +218,7 @@ connectButton.addEventListener("click", async () => {
     message("Conectando y cargando la versión publicada en GitHub…");
     const file = await githubRequest(`${API}?ref=main`);
     const data = JSON.parse(decodeBase64(file.content));
-    if (!Array.isArray(data.photos)) throw new Error("El formato de la galería no es válido.");
+    if (!Array.isArray(data.photos) || data.photos.some((photo) => !photo || !isMenuImageSource(photo.src) || typeof photo.alt !== "string")) throw new Error("El formato de la galería no es válido.");
     if (!Array.isArray(data.menu) || data.menu.some((group) => typeof group.name !== "string" || !Array.isArray(group.items) || group.items.some((item) => typeof item.name !== "string" || typeof item.description !== "string" || typeof item.price !== "string"))) throw new Error("El formato de la carta no es válido.");
     content = data;
     sha = file.sha;
@@ -288,7 +289,7 @@ document.getElementById("remove-item-image").addEventListener("click", () => {
 photoInput.addEventListener("change", async () => {
   const file = photoInput.files[0];
   if (!file) return;
-  if (content.photos.length >= 3) { message("La galería admite hasta tres fotos. Elimina una antes de añadir otra."); photoInput.value = ""; return; }
+  if (content.photos.length >= MAX_PHOTOS) { message(`La galería admite hasta ${MAX_PHOTOS} fotos. Elimina una antes de añadir otra.`); photoInput.value = ""; return; }
   busy = true;
   photoInput.disabled = true;
   publishButton.disabled = true;

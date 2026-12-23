@@ -7,7 +7,137 @@
   "phone": "603 39 48 65",
   "hours": "Consulta el horario actualizado antes de visitarnos.",
   "menuUrl": "https://r.qamarero.com/la-corrala-escondida-coctel-cafe",
-  "photos": [],
+  "photos": [
+    {
+      "src": "imagenes/galeria-patio.jpg",
+      "alt": "Patio al aire libre con mesas y sillas de colores junto a una pared de ladrillo"
+    },
+    {
+      "src": "imagenes/galeria-sala.jpg",
+      "alt": "Interior con galería de madera, columnas de piedra, vigas y libros colgando del techo"
+    },
+    {
+      "src": "imagenes/galeria-vigas.jpg",
+      "alt": "Vista desde la galería superior con vigas de madera y paredes de ladrillo"
+    },
+    {
+      "src": "imagenes/galeria-coctel.jpg",
+      "alt": "Cóctel de frutos rojos con espuma y hierbabuena sobre una mesa de madera"
+    },
+    {
+      "src": "imagenes/galeria-patatas.jpg",
+      "alt": "Plato de patatas gajo con taquitos de bacon y pimientos fritos"
+    },
+    {
+      "src": "imagenes/galeria-entrada.jpg",
+      "alt": "Puerta con arco de piedra y fachada de La Corrala Escondida de noche"
+    },
+    {
+      "src": "imagenes/galeria-hamburguesa.jpg",
+      "alt": "Hamburguesa con queso fundido y ensalada, acompañada de patatas gajo"
+    },
+    {
+      "src": "imagenes/galeria-sala-ladrillo.jpg",
+      "alt": "Rincón del salón con pared de ladrillo visto, mesas y techo de vigas de madera"
+    }
+  ],
+  "ratings": {
+    "checkedAt": "2026-12-23",
+    "sources": [
+      {
+        "name": "Google",
+        "score": 4.3,
+        "count": 1166,
+        "breakdown": { "5": 704, "4": 289, "3": 81, "2": 21, "1": 71 },
+        "url": "https://www.google.com/maps/place/La+Corrala+Escondida+C%C3%B3ctel-Caf%C3%A9/@40.4785921,-3.3710941,696m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd424911fa58c7d5:0x1653589444405a28!8m2!3d40.478588!4d-3.3685138!16s%2Fg%2F11bt_hqgdx"
+      },
+      {
+        "name": "Tripadvisor",
+        "score": 4.2,
+        "count": 43,
+        "url": "https://www.tripadvisor.es/Attraction_Review-g562644-d8747894-Reviews-La_Corrala_Escondida_coctel_cafe-Alcala_De_Henares.html"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "quote": "La atención maravillosa, la decoración original y el ambiente muy guay.",
+      "author": "Marta A.",
+      "source": "Google",
+      "stars": 5
+    },
+    {
+      "quote": "Decidimos entrar y fue un descubrimiento, nos encantó. […] Tiene terraza y pueden pasar perritos, cosa que nos encantó. Volveremos.",
+      "author": "Lucía H.",
+      "source": "Google",
+      "stars": 5
+    },
+    {
+      "quote": "Muy buenos cócteles. El Moscow Mule delicioso.",
+      "author": "Javier C.",
+      "source": "Google",
+      "stars": 5
+    },
+    {
+      "quote": "Un bonito y agradable sitio en Alcalá para cenar, charlar, tomar una copa o un café. Muy buena atención y servicio.",
+      "author": "Arturo C.",
+      "source": "Google",
+      "stars": 5
+    },
+    {
+      "quote": "Uno de los sitios más bonitos de Alcalá, camareros muy amables, se respira buen rollo, los cócteles variados.",
+      "source": "Tripadvisor"
+    },
+    {
+      "quote": "Un sitio increíble donde pasar un rato divertido y distendido en Alcalá. 100% recomendable, un trato excepcional.",
+      "source": "Tripadvisor"
+    }
+  ],
+  "eventsUrl": "https://www.instagram.com/la_corrala_escondida_alcala/",
+  "events": [
+    {
+      "date": "31 de octubre de 2026",
+      "tag": "Solidaridad",
+      "title": "Mañana solidaria de La Voz de Hugo",
+      "text": "La asociación La Voz de Hugo (SATB2 · inclusión) celebró en La Corrala una mañana solidaria «terrorífica» y nos agradeció «nuevamente» la solidaridad y la atención."
+    },
+    {
+      "date": "Octubre de 2026",
+      "tag": "Música",
+      "title": "Fran Hita y «Tardes en el Corral»",
+      "text": "Tras su concierto en el Corral de Comedias, el cantautor Fran Hita celebró la fiesta posterior en La Corrala y nos agradeció que le abriésemos las puertas de nuestro local."
+    },
+    {
+      "date": "5 de septiembre de 2026",
+      "tag": "Humor",
+      "title": "Gala del Error404 Podcast",
+      "text": "El Error404 Podcast celebró aquí la gala de su primera temporada con un cartel de humoristas, y nos dio las gracias por la acogida."
+    },
+    {
+      "date": "3 de mayo de 2026",
+      "tag": "Humor",
+      "title": "Día de la Madre con Arturo Cejas",
+      "text": "Menú especial, monólogo de humor en directo con Arturo Cejas y sorteos para las mamás."
+    },
+    {
+      "date": "23 de abril de 2026",
+      "tag": "Cultura",
+      "title": "Día del Libro con Cervantes",
+      "text": "El colectivo 31 Enero Tercios grabó en La Corrala un vídeo de Cervantes para celebrar el Día del Libro, y nos recomiendan siempre."
+    },
+    {
+      "date": "17 de abril de 2026",
+      "tag": "Magia",
+      "title": "Cena con espectáculo de magia",
+      "text": "Una cena con espectáculo de magia en directo junto a Nacho Pavía."
+    },
+    {
+      "date": "2026",
+      "tag": "Foodies",
+      "title": "Hamburguesas con reseña",
+      "text": "La cuenta @rincongastroamor reseñó nuestras hamburguesas y nos incluyó en sus listas de dónde comer hamburguesas en Alcalá."
+    }
+  ],
   "menu": [
     {
       "name": "EVENTOS",

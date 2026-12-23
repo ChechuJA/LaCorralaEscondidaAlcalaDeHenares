@@ -8,12 +8,13 @@
   <title>La Corrala Escondida · Cóctel Café</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script src="menu-images.js" defer></script>
   <script src="site.js" defer></script>
 </head>
 <body>
   <header class="header">
     <a class="brand" href="#inicio" aria-label="La Corrala Escondida, inicio"><span class="brand-mark">✳</span><span>LA CORRALA <small>ESCONDIDA</small></span></a>
-    <nav aria-label="Navegación principal"><a href="#historia">El rincón</a><a href="#galeria">Galería</a><a href="#visita">Encuéntranos</a><a class="nav-button" href="#carta">Ver la carta <span>↗</span></a></nav>
+    <nav aria-label="Navegación principal"><a href="#historia">El rincón</a><a href="#galeria">Galería</a><a href="#opiniones">Opiniones</a><a href="#eventos">Eventos</a><a href="#visita">Encuéntranos</a><a class="nav-button" href="#carta">Ver la carta <span>↗</span></a></nav>
   </header>
   <main>
     <section class="hero" id="inicio">
@@ -22,9 +23,10 @@
         <h1>Un secreto<br><em>bien guardado.</em></h1>
         <p class="hero-copy" data-field="intro">Cócteles, conversaciones sin prisa y un patio escondido en el corazón de Alcalá.</p>
         <div class="hero-actions"><a class="button button-gold" href="#carta">Descubre nuestra carta <span>↗</span></a><a class="text-link" href="#historia">Entra y descubre <span>↓</span></a></div>
+                <a class="hero-rating" id="hero-rating" href="#opiniones" hidden></a>
       </div>
       <div class="hero-art" aria-hidden="true"><div class="arch arch-outer"></div><div class="arch arch-inner"></div><div class="moon">✳</div><div class="art-caption">CÓCTEL · CAFÉ<br><span>ALCALÁ DE HENARES</span></div></div>
-      <div class="hero-bottom wrap"><span>UN LUGAR PARA QUEDARSE</span><span>01 / 04</span><span>DESLIZA PARA DESCUBRIR ↓</span></div>
+      <div class="hero-bottom wrap"><span>UN LUGAR PARA QUEDARSE</span><span>01 / 06</span><span>DESLIZA PARA DESCUBRIR ↓</span></div>
     </section>
     <div class="ticker" aria-hidden="true"><span>BUENAS HISTORIAS</span><b>✳</b><span>CÓCTELES CON ALMA</span><b>✳</b><span>SIN PRISAS</span><b>✳</b><span>UN PATIO ESCONDIDO</span><b>✳</b><span>BUENAS HISTORIAS</span></div>
     <section class="story section wrap" id="historia">
@@ -33,7 +35,20 @@
     </section>
     <section class="menu-section" id="carta"><div class="menu-inner wrap"><div><p class="eyebrow">02 / PARA BRINDAR</p><h2>Una carta para<br><em>cada historia.</em></h2><p>Desde el primer café hasta ese cóctel que alarga la noche. Descubre todo lo que tenemos preparado para ti.</p><a class="button button-gold" id="menu-link" href="carta.html">Abrir la carta completa <span>↗</span></a></div><div class="menu-decoration" aria-hidden="true"><div class="menu-circle"><span>LA CORRALA</span><strong>✳</strong><small>COCKTAILS & CONVERSACIONES</small></div><div class="menu-line"></div></div></div></section>
     <section class="gallery section wrap" id="galeria"><div class="section-heading"><div><p class="eyebrow dark">03 / INSTANTES EN LA CORRALA</p><h2>Un poco de <em>magia cotidiana.</em></h2></div><p>Rincones, detalles y momentos para recordar.</p></div><div id="gallery-grid" class="gallery-grid"><div class="gallery-empty"><span>✳</span><p>Muy pronto, más rincones de La Corrala.</p></div></div></section>
-    <section class="visit" id="visita"><div class="wrap visit-inner"><div><p class="eyebrow">04 / TE ESPERAMOS</p><h2>Nos encontramos<br><em>en La Corrala.</em></h2><p>Ven a descubrir nuestro pequeño rincón en Alcalá de Henares.</p><a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=La+Corrala+Escondida+Calle+Damas+9+Alcal%C3%A1+de+Henares" target="_blank" rel="noopener noreferrer">Cómo llegar <span>↗</span></a></div><div class="visit-details"><div><span>DÓNDE ESTAMOS</span><p data-field="address">Calle Damas, 9 · 28801 Alcalá de Henares, Madrid</p></div><div><span>HORARIO</span><p data-field="hours">Consulta el horario actualizado antes de visitarnos.</p></div><div><span>CONTACTO</span><p><a id="phone-link" href="tel:+34603394865" data-field="phone">603 39 48 65</a></p></div></div></div></section>
+    <section class="reviews section" id="opiniones" hidden>
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow dark">04 / LO QUE DICEN DE NOSOTROS</p><h2>Opiniones de <em>quienes nos visitan.</em></h2></div><p id="ratings-note">Valoraciones públicas de nuestros clientes.</p></div>
+        <div id="ratings-grid" class="ratings-grid"></div>
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+    <section class="events" id="eventos" hidden>
+      <div class="wrap events-inner">
+        <div class="events-intro"><p class="eyebrow">05 / POR AQUÍ HAN PASADO</p><h2>Noches que <em>se recuerdan.</em></h2><p>Magia, humor, música y causas solidarias: algunas de las citas que hemos vivido entre estas paredes. Y las que vendrán.</p><a class="button button-gold" id="events-link" href="#visita" hidden>Síguenos en Instagram <span>↗</span></a></div>
+        <ol id="events-list" class="events-list"></ol>
+      </div>
+    </section>
+    <section class="visit" id="visita"><div class="wrap visit-inner"><div><p class="eyebrow">06 / TE ESPERAMOS</p><h2>Nos encontramos<br><em>en La Corrala.</em></h2><p>Ven a descubrir nuestro pequeño rincón en Alcalá de Henares.</p><a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=La+Corrala+Escondida+Calle+Damas+9+Alcal%C3%A1+de+Henares" target="_blank" rel="noopener noreferrer">Cómo llegar <span>↗</span></a></div><div class="visit-details"><div><span>DÓNDE ESTAMOS</span><p data-field="address">Calle Damas, 9 · 28801 Alcalá de Henares, Madrid</p></div><div><span>HORARIO</span><p data-field="hours">Consulta el horario actualizado antes de visitarnos.</p></div><div><span>CONTACTO</span><p><a id="phone-link" href="tel:+34603394865" data-field="phone">603 39 48 65</a></p></div></div></div></section>
   </main>
   <footer><div class="wrap footer-inner"><a class="footer-brand" href="#inicio">✳ &nbsp; LA CORRALA ESCONDIDA</a><span>UN RINCÓN EN ALCALÁ DE HENARES</span><a href="admin.html">Acceso equipo</a></div></footer>
 </body>

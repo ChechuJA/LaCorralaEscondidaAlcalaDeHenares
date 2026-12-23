@@ -17,9 +17,18 @@ Los cambios solo se publican al pulsar el botón; cerrar la pestaña antes los d
 ### Cambiar el resto de la web
 
 - En **Edita la información** puedes modificar los textos de presentación, la dirección, el teléfono y el horario.
-- En **Galería** puedes añadir hasta tres fotografías propias o autorizadas y escribir una descripción para cada una. Las fotografías de productos y galería admiten JPG, PNG o WebP de menos de 15 MB cada una; el editor las comprime. Si indica que las fotos ocupan demasiado espacio, utiliza menos imágenes o más pequeñas.
+- En **Galería** puedes añadir fotografías propias o autorizadas (hasta 12 en total) y escribir una descripción para cada una. Las fotografías de productos y galería admiten JPG, PNG o WebP de menos de 15 MB cada una; el editor las comprime. Si indica que las fotos ocupan demasiado espacio, utiliza menos imágenes o más pequeñas.
 - Los botones de añadir, eliminar o cambiar fotos también requieren pulsar **Publicar cambios**. Revisa la web tras publicar.
 - La carta de esta web y la de Qamarero son independientes: los cambios realizados en una no se sincronizan con la otra. Confirma los precios y la disponibilidad en ambas.
+
+### Estrellas, opiniones y eventos
+
+La portada muestra las estrellas de Google y Tripadvisor, algunas opiniones de clientes y la sección «Noches que se recuerdan» con eventos pasados. Estos datos **no se editan desde el panel**; están en [data.json](data.json) y se cambian con la edición de archivos en GitHub descrita abajo (o pidiéndoselo a quien administre el repositorio):
+
+- `ratings`: nota (`score`), número de opiniones (`count`), reparto por estrellas de Google (`breakdown`, debe sumar `count`), enlace (`url`) y fecha de consulta (`checkedAt`, formato `AAAA-MM-DD`). Las notas de Google y Tripadvisor cambian con el tiempo: revísalas de vez en cuando y actualiza la fecha.
+- `reviews`: frases literales de clientes con su `source` (Google o Tripadvisor), su `author` (nombre e inicial del apellido, opcional) y `stars` (opcional). Usa solo opiniones reales y no cambies su texto salvo para acortarlo con «[…]».
+- `events`: cada evento tiene `date`, `tag`, `title` y `text`. Se muestran en el orden del archivo, de más reciente a más antiguo. `eventsUrl` es el enlace del botón «Síguenos en Instagram».
+- Si borras `ratings`, `reviews` o `events`, la sección correspondiente se oculta sola.
 
 Si no puedes acceder al panel, pide ayuda a la persona responsable del repositorio. Como alternativa técnica, una persona con permiso de escritura puede editar [data.json](data.json) en GitHub: abrir el archivo, pulsar el lápiz, modificar solo los campos necesarios respetando el formato JSON y guardar con **Commit changes**. Un cambio incorrecto de comillas o comas puede impedir que cargue la carta; revisa la web tras publicar.
 
@@ -52,11 +61,19 @@ El QR de [qr-carta.svg](qr-carta.svg) dirige actualmente a la carta de GitHub Pa
 
 ## Datos pendientes de confirmar
 
-La dirección y el teléfono proceden de fichas públicas; conviene confirmarlos con el establecimiento. Los horarios encontrados no son consistentes, por lo que la web invita a consultarlos. La galería comienza vacía deliberadamente: sube fotografías propias o autorizadas.
+La dirección y el teléfono proceden de fichas públicas; conviene confirmarlos con el establecimiento. Los horarios encontrados no son consistentes, por lo que la web invita a consultarlos. Instagram indica un segundo teléfono de reservas (692 068 134) que no figura en la web: confirma si debe añadirse.
 
 La carta y 185 fotografías de productos se importaron de Qamarero el 16 de diciembre de 2026 con autorización del propietario; ocho productos no tenían fotografía en la fuente. Conviene revisar precios, disponibilidad, eventos estacionales y alérgenos antes de utilizarla: por ejemplo, la fuente muestra 25 € para el «Menú navidad 1», pero su descripción indica 35 €, por lo que figura como precio pendiente de confirmación. Los vinos se muestran con sus precios de copa y botella consultados en sus opciones. La web no ofrece información de alérgenos; consulta siempre al personal.
 
-Para inspirar el tono se consultaron [Tripadvisor](https://www.tripadvisor.com.ar/Attraction_Review-g562644-d8747894-Reviews-La_Corrala_Escondida_coctel_cafe-Alcala_De_Henares.html) y [una recopilación de opiniones](https://bebidassingulares.es/madrid/alcala-de-henares/la-corrala-escondida-coctel-cafe/). Se mencionan positivamente el entorno, el ambiente y los cócteles; también aparecen críticas sobre cócteles, atención y ventilación. No se han reproducido reseñas ni incorporado imágenes de terceros.
+Para inspirar el tono se consultaron [Tripadvisor](https://www.tripadvisor.com.ar/Attraction_Review-g562644-d8747894-Reviews-La_Corrala_Escondida_coctel_cafe-Alcala_De_Henares.html) y [una recopilación de opiniones](https://bebidassingulares.es/madrid/alcala-de-henares/la-corrala-escondida-coctel-cafe/). Se mencionan positivamente el entorno, el ambiente y los cócteles; también aparecen críticas sobre cócteles, atención y ventilación.
+
+**Valoraciones, opiniones y fotos de la galería (23 de diciembre de 2026).** El propietario encargó incorporarlas y declara tener los derechos de las fotografías.
+
+- **Google:** 4,3 de 5 con 1.166 opiniones (704 de 5 estrellas, 289 de 4, 81 de 3, 21 de 2 y 71 de 1), leídas en la ficha pública de Google Maps. Las cuatro opiniones de Google son citas literales de la ficha, con nombre e inicial.
+- **Tripadvisor:** el enlace facilitado (`d33406134`) es una ficha vacía y sin reclamar, sin opiniones. Las opiniones están en otra ficha (`d8747894`), a la que enlaza la web. Su nota (4,2) y su número de opiniones (43) se obtuvieron de un buscador porque Tripadvisor bloquea el acceso automático: **confírmalos y corrígelos si han cambiado**. Conviene reclamar la ficha vacía o pedir a Tripadvisor que la fusione con la buena. Las dos citas de Tripadvisor figuran sin autor porque no constaba, y en ellas se corrigieron dos erratas.
+- **Galería:** ocho fotografías de la ficha de Google Maps, guardadas en `imagenes/galeria-*.jpg`, redimensionadas y sin metadatos. Se descartaron las que mostraban a personas reconocibles o una marca de fecha, y una se recortó para quitar a una persona del fondo. La del patio la subió el propio negocio; las demás pueden ser de clientes, por lo que se apoyan en la autorización del propietario: si algún autor la reclama, elimínala de `photos` en `data.json`.
+- **Eventos:** proceden de publicaciones públicas de Instagram (@la_corrala_escondida_alcala) y de una nota de Alcalá Viva sobre el espectáculo del 3 de mayo. Solo se recoge lo que dicen esas fuentes; añade o corrige precios, horarios y próximas citas con datos reales.
+- Google e Instagram limitan lo que se ve sin iniciar sesión; no se usó ninguna cuenta, así que no se han revisado todas las opiniones ni todas las fotos.
 
 ## Vista local
 

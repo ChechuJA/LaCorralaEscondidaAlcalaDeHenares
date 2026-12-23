@@ -31,6 +31,31 @@ test("las fotografías de productos importadas existen localmente", async () => 
   }));
 });
 
+test("la galería usa fotografías locales con descripción", async () => {
+  const data = JSON.parse(await readFile("data.json", "utf8"));
+  const source = await readFile("menu-images.js", "utf8");
+  assert.ok(data.photos.length >= 1 && data.photos.length <= 12);
+  await Promise.all(data.photos.map(async (photo) => {
+    assert.equal(vm.runInNewContext(`${source}\nisMenuImageSource(value)`, { value: photo.src }), true);
+    assert.ok(photo.alt.trim().length > 0);
+    assert.ok((await readFile(photo.src)).length > 0);
+  }));
+});
+
+test("las valoraciones, opiniones y eventos tienen datos coherentes", async () => {
+  const data = JSON.parse(await readFile("data.json", "utf8"));
+  assert.match(data.ratings.checkedAt, /^\d{4}-\d{2}-\d{2}$/);
+  for (const source of data.ratings.sources) {
+    assert.ok(source.score > 0 && source.score <= 5);
+    assert.ok(Number.isInteger(source.count) && source.count > 0);
+    assert.match(source.url, /^https:\/\//);
+    if (source.breakdown) assert.equal(Object.values(source.breakdown).reduce((total, value) => total + value, 0), source.count);
+  }
+  assert.ok(data.reviews.length > 0 && data.reviews.every((review) => review.quote && review.source));
+  assert.ok(data.events.length > 0 && data.events.every((event) => event.title && event.text));
+  assert.match(data.eventsUrl, /^https:\/\//);
+});
+
 test("las imágenes solo admiten archivos locales o datos de imagen", async () => {
   const source = await readFile("menu-images.js", "utf8");
   const accepts = (value) => vm.runInNewContext(`${source}\nisMenuImageSource(value)`, { value });
